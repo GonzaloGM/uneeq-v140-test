@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "uneeq-js": "^3.0.16-preview.90"
+    "uneeq-js": "^3.0.16-preview.140"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
