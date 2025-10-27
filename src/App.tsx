@@ -46,12 +46,14 @@ function App() {
         personaId: "2a2afafc-d338-47f7-9502-e3c53392087c",
         connectionUrl: "https://api.uneeq.io",
         messageHandler: (msg) => messageHandlerRef.current(msg),
-        videoContainerElement: avatarVideoRef.current,
         speechRecognitionLocales: "en-US,es-MX",
         sessionToken: token,
         cameraAnchorHorizontal: CameraAnchorHorizontal.Left,
         cameraAnchorDistance: CameraAnchorDistance.LooseCloseUp,
         sessionId: "1234567890",
+        // @ts-expect-error - Layout mode is not defined in the UneeqConfig interface
+        layoutMode: "contained",
+        containedElementIdName: "uneeqContainedLayout",
       });
 
       setUneeqInstance(uneeq);
@@ -79,10 +81,10 @@ function App() {
   return (
     <div className="app">
       <div
-        className="avatar-container"
+        className="uneeqContainedLayout"
         ref={avatarVideoRef}
         style={{ width: "800px", height: "600px" }}
-        id="avatar-container"
+        id="uneeqContainedLayout"
       ></div>
       <div className="button-container">
         <button
